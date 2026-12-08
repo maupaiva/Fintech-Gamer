@@ -1,0 +1,7 @@
+# Dependências do Node / Tailwind CLI
+node_modules/
+
+# Arquivos de sistema e logs
+*.log
+.DS_Store
+Thumbs.db
